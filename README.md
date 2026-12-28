@@ -62,6 +62,3 @@ A hands-on homelab built to practice enterprise networking, firewall configurati
 
 ## Troubleshooting & Lessons Learned
 
-*Document real issues you hit and how you fixed them—this is one of the strongest sections for technical interviews.*
-
-- **Example:** *NIC not detected on first boot* — Reseated PCIe riser and confirmed interface names (`igb0`–`igb3`) in BIOS/OS.
