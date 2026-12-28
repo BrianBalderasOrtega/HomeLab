@@ -25,9 +25,7 @@ A hands-on homelab built to practice enterprise networking, firewall configurati
 ```mermaid
 flowchart TD
     ISP(("ISP / WAN<br/>(Internet)")) -->|Ethernet| FW["Lenovo ThinkCentre M720q<br/>Router / Firewall / Proxmox<br/>(Quad-Port 1GbE NIC)"]
-    
     FW -->|"802.1Q Trunk<br/>(VLANs 10, 20, 30, 40)"| SW["Managed Switch<br/>(L2/L3 Switching)"]
-
     SW -->|"VLAN 10"| MGMT["MGMT - 10.0.10.0/24<br/>Admin PC / Switch & FW UI"]
     SW -->|"VLAN 20"| LAN["LAN - 10.0.20.0/24<br/>Trusted Personal Devices"]
     SW -->|"VLAN 30"| LAB["LAB - 10.0.30.0/24<br/>Test VMs & Raspberry Pi 4<br/>(DNS / Monitoring)"]
