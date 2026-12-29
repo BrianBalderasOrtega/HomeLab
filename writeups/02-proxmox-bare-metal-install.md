@@ -44,3 +44,5 @@ Proxmox did not pull a DHCP lease during installation and fell back to `192.168.
        bridge-ports nic0
        bridge-stp off
        bridge-fd 0
+
+       
