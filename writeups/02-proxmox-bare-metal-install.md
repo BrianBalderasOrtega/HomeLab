@@ -45,4 +45,5 @@ Proxmox did not pull a DHCP lease during installation and fell back to `192.168.
        bridge-stp off
        bridge-fd 0
 
-       
+       <img width="1917" height="831" alt="proxmox-dashboard png" src="https://github.com/user-attachments/assets/d8e57de0-ec99-43a4-b595-0b295c14838a" />
+
