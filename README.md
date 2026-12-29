@@ -59,6 +59,7 @@ flowchart TD
 ## Build Roadmap
 - [x] Acquire base hardware (ThinkCentre M720q, Intel I340-T4 NIC, PCIe riser)
 - [x] [Create multi-boot bare-metal hypervisor installer (Ventoy + Proxmox VE)](./writeups/01-bootable-installer.md)
+- [x] [02 — Bare-Metal Proxmox VE Installation & Network Troubleshooting](writeups/02-proxmox-bare-metal-install.md)
 - [ ] Install NIC and verify all 4 interfaces
 - [ ] Install and configure router/firewall OS (`pfSense` / `OPNsense` / `Proxmox`)
 - [ ] Configure managed switch VLANs and 802.1Q trunk link
